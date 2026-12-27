@@ -7,7 +7,16 @@ A Windows overlay for studying pool geometry. Compare direct shots with cushion 
 >
 > Read Miniclip’s [rules on cheating](https://support.miniclip.com/hc/en-us/articles/360008920154-Using-Mods-Cheats-or-Exploits) and [account ban policy](https://support.miniclip.com/hc/en-us/articles/4404769492497-Banned-accounts).
 
-**Version 1.8.322** · [Features](#features) · [Controls](#controls) · [Source setup](#source-setup) · [Changelog](CHANGELOG.md)
+[Windows downloads](#windows-downloads) · [Features](#features) · [Controls](#controls) · [Source setup](#source-setup) · [Changelog](CHANGELOG.md)
+
+## Windows downloads
+
+**[Download 8 Ball Pool Aim 1.8.322](https://github.com/crashinz/8-Ball-Pool-Aim-tool/releases/latest/download/8-Ball-Pool-Aim-Windows.zip)** · **[Download Exact Measurements Companion 0.10.57](https://github.com/crashinz/8-Ball-Pool-Aim-tool/releases/latest/download/Exact-Measurements-Companion-Windows.zip)**
+
+Windows 10/11, 64-bit. No Python installation, build tools or earlier version required. [Release notes and SHA-256 checksums](https://github.com/crashinz/8-Ball-Pool-Aim-tool/releases/latest).
+
+1. Extract the **Aim** ZIP completely. Keep the `_internal` folder beside `8 Ball Pool Aim.exe` and open that executable.
+2. The companion is optional. For Chrome integration, extract the **Companion** ZIP to a permanent folder and follow the [companion setup guide](browser_companion/README.md). It includes the extension and local host 0.26.
 
 ## One table, three views
 
@@ -53,7 +62,7 @@ The examples below use the app’s planner with the same fictional layout. Follo
 
 ## Source setup
 
-This public edition contains source code and example images. No old installers, personal recordings or account data are required for the examples above.
+For developers who want to build the app from source. Most users can use the Windows downloads above.
 
 1. On 64-bit Windows, install Python 3.12 with the Python launcher.
 2. [Download the source](https://github.com/crashinz/8-Ball-Pool-Aim-tool/archive/refs/heads/main.zip) and extract it to a writable folder.
