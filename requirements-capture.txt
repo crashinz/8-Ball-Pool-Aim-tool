@@ -1,0 +1,2 @@
+# Install with --no-deps after requirements.txt: headless OpenCV already supplies cv2.
+windows-capture==2.0.1

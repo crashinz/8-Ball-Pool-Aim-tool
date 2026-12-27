@@ -1,0 +1,19 @@
+{
+  "manifest_version": 3,
+  "name": "8 Ball Pool Aim — Exact Measurements",
+  "version": "0.10.57",
+  "description": "Local measurements and explicitly requested practice or Player 1 shots with measured-input release checks. No uploads.",
+  "permissions": [
+    "debugger",
+    "nativeMessaging",
+    "activeTab"
+  ],
+  "background": {
+    "service_worker": "worker.js",
+    "type": "module"
+  },
+  "action": {
+    "default_popup": "popup.html"
+  },
+  "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAzT1GKOyXoBBgHyvEi1xuAYTg0XqZ19QGwbc+nc5kbL918JTrPiH/eTPwsEioBrsgpZX438iS5epSTOuwSA4RgtHaoa7eNSnsitdim4zM8SIlktvSMyxq0nvu5S/PNdquzq7Ajb+dssrwS87oQbi2duaizIk9KymwzQhUUQVb04z/qrsyH98uEaGDIH5OL9Nz42/oC53A7NAJFeqDn6M0fLn/t1hYJirkKDyuvVLM7ZMyP0V+sWXRTdOMNbI5yEAKkVcNeZyK3VaUYVLEnIgUaAVYcmapsp9OBg/0DzV52Lei+W4Bqe5v7ZHpYCmT/X7AFhCRwbqHMiYOXlWS1rRXBwIDAQAB"
+}

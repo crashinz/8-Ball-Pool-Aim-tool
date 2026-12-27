@@ -1,0 +1,13 @@
+<!doctype html><html><head><meta charset="utf-8"><title>Exact measurements</title>
+<style>body{font:14px system-ui;width:320px;padding:14px;color:#172737;background:#f5f8fc}button{font:inherit;padding:9px 14px;margin:4px;border:1px solid #687d91;border-radius:5px;background:white}#status{min-height:48px}small{display:block;line-height:1.5}details{margin-top:16px;border-top:1px solid #c5ced8;padding-top:12px}summary{cursor:pointer;font-weight:600}details p{font-size:13px;line-height:1.5}</style></head>
+<body><h3 id="title">Exact shot measurements</h3><p id="status">Loading…</p>
+<button id="start">Start on this game tab</button><button id="stop">Stop</button>
+<p>Records exact shot inputs and settled ball positions locally. Matching spin adjustments include mouse and game-control coordinates for calibration.</p>
+<small>Start connects this game tab to the local app. Automatic practice and city sessions start separately in the app. Stop disconnects measurements and cancels companion control. Nothing is uploaded.</small>
+<details><summary>Troubleshooting</summary>
+<p>These tests are not needed for normal play. Use them only when checking background input on a practice table.</p>
+<button id="pullprobe">Test small pull and cancel</button>
+<button id="probe">Test tab-only input — no shot</button>
+<small>The movement test sends tab-local movement and a Shift pair. The pull test briefly holds the cue, then confirms zero power before release. Neither test intentionally shoots. Stop cancels either test.</small>
+</details>
+<script type="module" src="popup.js"></script></body></html>

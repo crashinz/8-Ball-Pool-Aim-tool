@@ -1,0 +1,10 @@
+8 Ball Pool Aim 1.8.322 | Educational use only
+
+Using aiming assistance or automation against other players risks a permanent ban.
+Review the project README and the game rules before using this software.
+
+This directory contains the locally built Windows app. Keep the _internal folder beside 8 Ball Pool Aim.exe.
+Open 8 Ball Pool Aim.exe to launch the controls.
+
+Keep settings, recordings and diagnostic files private.
+Original project by Sushang Agnihotri. See LICENSE.
